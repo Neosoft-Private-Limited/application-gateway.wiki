@@ -2,31 +2,28 @@
 
 ## [API Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ApiModules)
 
-### [Downstream Configuration](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ConfigureDownstream)
+### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc)
+* [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#ListenPath)
+* [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#Internal)
 
-### [Versioning](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Versioning) 
+### [Internal](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Internal)
+### [Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance)
+### [Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version) 
+### [Rate Limit & Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota)
+### [Authentication](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication)
+
+
 
 * [Header](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Header)
-* [URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Url)
 
-* [Rate Limiting](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimiting)
-## [Authentication](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimiting)
+## [Key Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyModules)
 
-* [Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance)
-
-
-### [Key](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key)
-
-* [Key for APIs](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ApiKey)
-* [Key for Policies](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyKey)
-* [Global Rate Limit](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/GlobalRateLimit)
-* [Per API Rate Limit](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PerApiRateLimit)
+### [For API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi)
+### [For Policy](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy)
+### [Key Configuration](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf)
 
 
+## [Policy Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyModules)
 
-### [Policy](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Policy)
-* [Global Rate Limit](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/GlobalRateLimit)
-* [Per API Rate Limit](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PerApiRateLimit)
-
-
-
+### [Access Rights](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight)
+### [Policy Configuration](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyConf)
