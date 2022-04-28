@@ -4,26 +4,53 @@
 
 ### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#ListenPath)
-* [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#Internal)
+* [Internal](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#Internal)
+* [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#TargetUrl)
 
-### [Internal](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Internal)
 ### [Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance)
+* [Basic Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Desc)
+* [Weighting](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Weighting)
+
 ### [Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version) 
+* [Header](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#header)
+* [URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#URL)
+* [Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#Path)
+
 ### [Rate Limit & Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota)
+* [What is Rate Limit?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#RateLimitDesc)
+* [What is Quota?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#QuotaDesc)
+
 ### [Authentication](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication)
-
-
-
-* [Header](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Header)
+* [Open(Keyless)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Keyless)
+* [Authentication Token](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#AuthenticationToken)
+* [OIDC(Open ID Connect)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#OIDC)
+* [Mutual TLS](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#MTLS)
 
 ## [Key Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyModules)
 
 ### [For API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi)
-### [For Policy](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy)
-### [Key Configuration](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf)
+* [Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyDesc)
+* [Global Rate Limit and Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalRateLimit)
+* [Global Throttle](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalThrottle)
+* [API Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#KeyApiVersion)
+* [Per API Rate Limit and Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiRateLimit)
+* [Per API Throttle](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiThrottle)
+* [Path Based Permssion](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPathBasedPermission)
 
+### [For Policy](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy)
+* [Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PolicyDesc)
+
+### [Key Configuration](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf)
+* [Alias Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Alias)
+* [Expire](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Expire)
 
 ## [Policy Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyModules)
 
 ### [Access Rights](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight)
+* [API Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyApiVersion)
+* [Per API Rate Limit and Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPerApiRateLimit)
+* [Per API Throttle](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPerApiThrottle)
+* [Path Based Permssion](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPathBasedPermission)
+
 ### [Policy Configuration](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyConf)
+* [Input Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyConf#PolicyConfDesc)
