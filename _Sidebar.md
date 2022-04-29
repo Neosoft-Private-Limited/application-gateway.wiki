@@ -1,6 +1,6 @@
 # [Application Gateway (API Management Platform)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Introduction)
 
-## [API Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ApiModules)
+## [API Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Modules)
 
 ### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Listen-Path)
