@@ -1,6 +1,6 @@
 # API
 
-API module is basically an API endpoint which can configured with security, limitation and advanced other features
+API module is basically an API endpoint which can configured with security, limitation and other advanced features
 User will hit this endpoint in order to request a server API or multi node hosted application
 
 > How to Navigate and Create API ?
