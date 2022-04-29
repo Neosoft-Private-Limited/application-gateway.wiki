@@ -4,11 +4,11 @@
 
 ### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Listen-Path)
-* [Internal](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Internal)
+* [Internal](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#API-Status)
 * [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Target-Url)
 
 ### [Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance)
-* [Basic Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Desc)
+* [Basic Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Description)
 * [Weighting](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Weighting)
 
 ### [Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version) 
@@ -17,12 +17,12 @@
 * [Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#Path)
 
 ### [Rate Limit & Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota)
-* [What is Rate Limit?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#RateLimitDesc)
-* [What is Quota?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#QuotaDesc)
+* [What is Rate Limit?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Rate-Limit-Description)
+* [What is Quota?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Quota-Description)
 
 ### [Authentication](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication)
 * [Open(Keyless)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Keyless)
-* [Authentication Token](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#AuthenticationToken)
+* [Authentication Token](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Authentication-Token)
 * [OIDC(Open ID Connect)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#OIDC)
 * [Mutual TLS](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#MTLS)
 
