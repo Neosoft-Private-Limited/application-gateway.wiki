@@ -12,6 +12,18 @@ It is one of the most essential part of API definition in Application Gateway as
 ![Listen Path in URL pane](https://user-images.githubusercontent.com/92164758/165929420-c8858cb5-212b-495f-aabd-6e0fdbe5abd9.jpg)
 
 
+## API Status
+
+As when we use this API it would be in Active state
+We can toggle this status from Active to InActive or Vice Versa
+
+![api status](https://user-images.githubusercontent.com/92164758/165936051-14ffa0d3-21f7-45b4-854c-151abca4abfe.png)
+
+It can be useful in scenarios where one had configured an API and wants to temporarily stop this API from being used instead of deleting it.
+Activating that API would be as easy as just toggling a switch.
+
+
+
 ## Target URL 
 
 Target URL is endpoint which your API should hit after getting a request
