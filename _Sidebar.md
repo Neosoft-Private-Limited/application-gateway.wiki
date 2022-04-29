@@ -1,6 +1,6 @@
 # [Application Gateway (API Management Platform)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Introduction)
 
-## [API Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Modules)
+## [API Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Module)
 
 ### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Listen-Path)
@@ -26,7 +26,7 @@
 * [OIDC(Open ID Connect)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#OIDC)
 * [Mutual TLS](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#MTLS)
 
-## [Key Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyModules)
+## [Key Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Module)
 
 ### [For API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi)
 * [Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyDesc)
@@ -44,7 +44,7 @@
 * [Alias Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Alias)
 * [Expire](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Expire)
 
-## [Policy Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyModules)
+## [Policy Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Policy-Module)
 
 ### [Access Rights](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight)
 * [API Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyApiVersion)
