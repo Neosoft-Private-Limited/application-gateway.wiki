@@ -2,7 +2,7 @@
 
 ## [API Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ApiModules)
 
-### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc)
+### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#ListenPath)
 * [Internal](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#Internal)
 * [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#TargetUrl)
