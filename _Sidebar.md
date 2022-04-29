@@ -5,7 +5,7 @@
 ### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#ListenPath)
 * [Internal](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Internal)
-* [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#TargetUrl)
+* [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Target-Url)
 
 ### [Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance)
 * [Basic Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Desc)
