@@ -3,9 +3,9 @@
 ## [API Modules](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ApiModules)
 
 ### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description)
-* [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#ListenPath)
-* [Internal](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#Internal)
-* [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/BasicApiDesc#TargetUrl)
+* [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#ListenPath)
+* [Internal](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Internal)
+* [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#TargetUrl)
 
 ### [Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance)
 * [Basic Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Desc)
