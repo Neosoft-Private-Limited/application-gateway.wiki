@@ -1,4 +1,4 @@
-# [Application Gateway (API Management Platform)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Introduction)
+# [Application Gateway (API Management Platform)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Home)
 
 ## [API Module](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Module)
 
