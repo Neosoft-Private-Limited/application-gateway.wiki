@@ -1,8 +1,17 @@
-We can create new api by clicking Create button as shown below,
+> **How to Navigate and Create API ?**
 
-img 
+Open Gateway dropdown and click on APIs, it will take you to API list. Then click on **_Create API_** button.
+
+![select api from dropdown](https://user-images.githubusercontent.com/92164758/165929415-ea44e8aa-98e8-4d4b-bb1f-6a78beef0ebb.jpg)
+
+
+![create api btn](https://user-images.githubusercontent.com/92164758/165929417-ec6304c1-9212-4fb4-82b4-651a55bb8001.jpg)
+
+This page contains following fields;
 
 ### API Name
+
+
 ### Listen Path
 
 Listen path is part of URL which should be called to order make request to a particular API
@@ -36,3 +45,6 @@ We can toggle this status from Active to InActive or Vice Versa
 
 It can be useful in scenarios where one had configured an API and wants to temporarily stop this API from being used instead of deleting it.
 Activating that API would be as easy as just toggling a switch.
+
+
+Fill all the details and click on Save button on top right corner.
