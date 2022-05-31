@@ -38,6 +38,7 @@ It can be useful in scenarios where one had configured an API and wants to tempo
 
 **Now, fill all the details and click on Save button on top right corner.**
 
+
 ![CreateApiFilled](https://user-images.githubusercontent.com/80381121/171162951-3d38aed0-171c-4794-a790-0b9964c7c085.PNG)
 
 After saving the data, it will redirect to update api page.
