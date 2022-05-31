@@ -8,6 +8,10 @@ An Application Gateway is the conductor that organizes the requests being proces
 
 An e‑commerce site might use an Application Gateway to provide mobile clients with an endpoint for retrieving all product details with a single request. It invokes various services, like product info and reviews, and combines the results.
 
+
+![GatewayUsecase](https://user-images.githubusercontent.com/80381121/171169263-70dbf9b9-93a7-4297-b270-9f5d9fc8eec0.png)
+
+
 ### Application resource
 
 You can download **_Application Gateway_** application project from [this link](https://github.com/NeoSOFT-Technologies/application-gateway).
