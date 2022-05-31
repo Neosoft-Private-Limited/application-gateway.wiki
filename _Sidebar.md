@@ -3,9 +3,10 @@
 ## [API Module](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Module)
 
 ### [Create API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api)
-* [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Listen-Path)
-* [API Status](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#API-Status)
-* [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Target-Url)
+* [API Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#API-Name)
+* [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#Listen-Path)
+* [API Status](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#API-Status)
+* [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Apin#Target-Url)
 
 ### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Listen-Path)
