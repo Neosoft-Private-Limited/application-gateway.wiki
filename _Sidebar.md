@@ -2,7 +2,7 @@
 
 ## [API Module](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Module)
 
-### [Basic](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description)
+### [Create API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Listen-Path)
 * [API Status](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#API-Status)
 * [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Basic-Description#Target-Url)
