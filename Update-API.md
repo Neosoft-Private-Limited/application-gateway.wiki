@@ -13,6 +13,6 @@ In update API page, there are multiple properties for an API functionality.
 * [Load Balancing](https://github.com/NeoSOFT-Technologies/application-gateway/wiki)
 * [Rate Limit and Quotas](https://github.com/NeoSOFT-Technologies/application-gateway/wiki)
 * [Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version)
-* [Cors Options](https://github.com/NeoSOFT-Technologies/application-gateway/wiki)
+* [CORS Options](https://github.com/NeoSOFT-Technologies/application-gateway/wiki)
 * [Whitelisted IPs](https://github.com/NeoSOFT-Technologies/application-gateway/wiki)
 * [Blacklisted IPs](https://github.com/NeoSOFT-Technologies/application-gateway/wiki)
