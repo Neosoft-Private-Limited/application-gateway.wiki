@@ -8,7 +8,7 @@
 * [API Status](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#API-Status)
 * [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Apin#Target-URL)
 
-### [Update API (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki)
+### [Update API (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Update-API)
 
 ### [Load Balance (Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance)
 * [Basic Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Description)
