@@ -2,7 +2,7 @@
 
 ## [API Module (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Module)
 
-### [Create API (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api)
+### [Onboard API (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-API)
 * [API Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#API-Name)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#Listen-Path)
 * [API Status](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#API-Status)
