@@ -2,33 +2,36 @@
 
 ## [API Module (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Module)
 
-### [Create API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api)
+### [Create API (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api)
 * [API Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#API-Name)
 * [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#Listen-Path)
 * [API Status](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#API-Status)
 * [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Apin#Target-URL)
 
+### [Update API (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki)
 
-### [Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance)
+### [Load Balance (Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance)
 * [Basic Load Balance](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Description)
 * [Weighting](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/LoadBalance#Weighting)
 
-### [Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version) 
+### [Rate Limit & Quota (Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota)
+* [What is Rate Limit?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Rate-Limit-Description)
+* [What is Quota?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Quota-Description)
+
+### [Version (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version) 
 * [Header](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#header)
 * [URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#URL)
 * [Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#Path)
 
-### [Rate Limit & Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota)
-* [What is Rate Limit?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Rate-Limit-Description)
-* [What is Quota?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Quota-Description)
 
-### [Authentication](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication)
+
+### [Authentication (Ankita & Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication)
 * [Open(Keyless)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Keyless)
 * [Authentication Token](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Authentication-Token)
-* [OIDC(Open ID Connect)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#OIDC)
-* [Mutual TLS](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#MTLS)
+* [OIDC(Open ID Connect) (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#OIDC)
+* [Mutual TLS (Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#MTLS)
 
-## [Key Module](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Module)
+## [Key Module (Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Module)
 
 ### [For API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi)
 * [Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyDesc)
@@ -46,7 +49,7 @@
 * [Alias Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Alias)
 * [Expire](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Expire)
 
-## [Policy Module](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Policy-Module)
+## [Policy Module (Alfaiz & Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Policy-Module)
 
 ### [Access Rights](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight)
 * [API Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyApiVersion)
