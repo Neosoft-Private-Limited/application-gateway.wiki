@@ -14,8 +14,8 @@ You can download **_Application Gateway_** application project from [this link](
 
 Once application setup is done, run the application and it will redirect you to login page as shown below,
 
-(image of login of App gateway not Console)
+![LoginPage](https://user-images.githubusercontent.com/80381121/171158179-34717787-997a-4b51-ae2e-09e153b3c840.png)
 
 Once you logged in, it will redirect you to Home page of appliaction.
 
-(img)
+![Dashboard](https://user-images.githubusercontent.com/80381121/171159223-ccf94795-c1f8-419d-9542-c8accd43f089.png)
