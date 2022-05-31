@@ -4,9 +4,9 @@ Once you click on update icon from API list, it will redirect you to Update API 
 * Version
 * Advanced Options
 
-There are API ID, API URL and API Status on Setting page.
+There are **API ID**, **API URL** and **API Status** on Setting page.
 
-(img)
+![SettingDetailsAPI](https://user-images.githubusercontent.com/80381121/171173875-375d5a6a-d317-492b-ac5f-73172bfc703a.png)
 
 In update API page, there are multiple properties for an API functionality.
 
