@@ -1,14 +1,11 @@
 API module is basically an API endpoint which can be configured with security, limitation and other advanced features. User will hit this endpoint in order to request a server API or multi node hosted application.
 
-> How to Navigate and Create API ?
+> **How to Navigate and Create API ?**
 
-Open Gateway dropdown and click on APIs
+Open Gateway dropdown and click on APIs, it will take you to API list. Then click on **_Create API_** button.
 
 ![select api from dropdown](https://user-images.githubusercontent.com/92164758/165929415-ea44e8aa-98e8-4d4b-bb1f-6a78beef0ebb.jpg)
 
-
-
-Click on Create API button on top right corner
 
 ![create api btn](https://user-images.githubusercontent.com/92164758/165929417-ec6304c1-9212-4fb4-82b4-651a55bb8001.jpg)
 
