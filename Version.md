@@ -17,11 +17,11 @@ This page contains two sections named **Version Setting** and **Versions** as sh
 
 ![Version3](https://user-images.githubusercontent.com/80381121/171401108-f1c7ec80-99eb-4e05-b893-bdc4dbf2ccd1.png)
 
-In Version Setting section, we can choose Version Data Location for version type and we need to add Version Identifier Key Name.
+In Version Setting section, we can choose **Version Data Location** for version type and we need to add **Version Identifier Key Name**.
 
 ![Version4](https://user-images.githubusercontent.com/80381121/171401128-88006f96-c92b-4b99-a2a7-53b566dfa947.png)
 
-In Versions section, we can add versions with Target URL and Expire Date.
+In Versions section, we can add versions with **Override Target Host** and **Expire Date**.
 
 ![Version5](https://user-images.githubusercontent.com/80381121/171401137-e1d2f073-359c-44ad-a48e-38d2ee1cca70.png)
 
@@ -39,8 +39,11 @@ It can be done by using the following methods:
 
 Custom Headers are used for providing additional information, troubleshooting and implementing server-side logic, etc. We will send the __version information in the custom header__ and check its value and return the response according to its value.
 
-Add version information in request header using the postman in order to test the API Versioning.
-(postman img)
+Add version information in request header using the postman in order to test the API Versioning as shown below,
+
+![VersionHeaderTest1](https://user-images.githubusercontent.com/80381121/171401171-4bd6b203-b1df-4147-9ff1-eb39d5f5b3b8.png)
+
+![VersionHeaderTest2](https://user-images.githubusercontent.com/80381121/171401179-bf23750e-a0fd-4621-8974-64c3d6cefbe4.png)
 
 ### URL or Form parameter
 
@@ -49,8 +52,11 @@ In this type, it _allows you to pass the version of the API as a parameter in th
 * https://dev-gateway.neosofttech.com/user?version=1
 * https://dev-gateway.neosofttech.com/user?version=2
 
+Run the API using the postman in order to test the API Versioning as shown below,
 
-(postman img)
+![VersionURLTest1](https://user-images.githubusercontent.com/80381121/171401261-ddf18277-29b4-4f77-b619-5193bd72403c.png)
+
+![VersionURLTest2](https://user-images.githubusercontent.com/80381121/171401281-9136951f-123a-4bea-ad7d-7b4c1c70e372.png)
 
 ### First Part of Path
 
@@ -59,9 +65,9 @@ Using the URL path is the most straightforward approach and most commonly used a
 * https://dev-gateway.neosofttech.com/v1/user
 * https://dev-gateway.neosofttech.com/v2/user
 
-![VersionHeaderTest1](https://user-images.githubusercontent.com/80381121/171401171-4bd6b203-b1df-4147-9ff1-eb39d5f5b3b8.png)
-![VersionHeaderTest2](https://user-images.githubusercontent.com/80381121/171401179-bf23750e-a0fd-4621-8974-64c3d6cefbe4.png)
+
+Run the API using the postman in order to test the API Versioning as shown below,
+
 ![VersionPathTest1](https://user-images.githubusercontent.com/80381121/171401196-6a7a1bd8-066f-4784-b7f3-71a6bc45f022.png)
+
 ![VersionPathTest2](https://user-images.githubusercontent.com/80381121/171401228-b12d60ea-dfeb-4a40-a684-7af7a7d4d146.png)
-![VersionURLTest1](https://user-images.githubusercontent.com/80381121/171401261-ddf18277-29b4-4f77-b619-5193bd72403c.png)
-![VersionURLTest2](https://user-images.githubusercontent.com/80381121/171401281-9136951f-123a-4bea-ad7d-7b4c1c70e372.png)
