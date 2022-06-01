@@ -6,6 +6,26 @@ While working on an existing application or creating a new one, we may create mu
 
 API versioning is required because it ensures _stability and reliability_. If you don't properly version APIs, it can have disastrous effects on _downstream products and services_.
 
+
+In update API page, there is one section for versioning named **Version**.
+
+![Version1](https://user-images.githubusercontent.com/80381121/171401057-cf3ab893-96b3-48ae-ab04-fe016eca70b2.png)
+
+This page contains two sections named **Version Setting** and **Versions** as shown below,
+
+![Version2](https://user-images.githubusercontent.com/80381121/171401092-73cf1b56-b4b2-46b3-a49b-5b3d8bf1639e.png)
+
+![Version3](https://user-images.githubusercontent.com/80381121/171401108-f1c7ec80-99eb-4e05-b893-bdc4dbf2ccd1.png)
+
+In Version Setting section, we can choose Version Data Location for version type and we need to add Version Identifier Key Name.
+
+![Version4](https://user-images.githubusercontent.com/80381121/171401128-88006f96-c92b-4b99-a2a7-53b566dfa947.png)
+
+In Versions section, we can add versions with Target URL and Expire Date.
+
+![Version5](https://user-images.githubusercontent.com/80381121/171401137-e1d2f073-359c-44ad-a48e-38d2ee1cca70.png)
+
+
 #### API Versioning Ways
 
 It can be done by using the following methods:
@@ -39,12 +59,6 @@ Using the URL path is the most straightforward approach and most commonly used a
 * https://dev-gateway.neosofttech.com/v1/user
 * https://dev-gateway.neosofttech.com/v2/user
 
-
-![Version1](https://user-images.githubusercontent.com/80381121/171401057-cf3ab893-96b3-48ae-ab04-fe016eca70b2.png)
-![Version2](https://user-images.githubusercontent.com/80381121/171401092-73cf1b56-b4b2-46b3-a49b-5b3d8bf1639e.png)
-![Version3](https://user-images.githubusercontent.com/80381121/171401108-f1c7ec80-99eb-4e05-b893-bdc4dbf2ccd1.png)
-![Version4](https://user-images.githubusercontent.com/80381121/171401128-88006f96-c92b-4b99-a2a7-53b566dfa947.png)
-![Version5](https://user-images.githubusercontent.com/80381121/171401137-e1d2f073-359c-44ad-a48e-38d2ee1cca70.png)
 ![VersionHeaderTest1](https://user-images.githubusercontent.com/80381121/171401171-4bd6b203-b1df-4147-9ff1-eb39d5f5b3b8.png)
 ![VersionHeaderTest2](https://user-images.githubusercontent.com/80381121/171401179-bf23750e-a0fd-4621-8974-64c3d6cefbe4.png)
 ![VersionPathTest1](https://user-images.githubusercontent.com/80381121/171401196-6a7a1bd8-066f-4784-b7f3-71a6bc45f022.png)
