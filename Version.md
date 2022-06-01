@@ -43,7 +43,7 @@ Add version information in request header using the postman in order to test the
 
 ![VersionHeaderTest1](https://user-images.githubusercontent.com/80381121/171401171-4bd6b203-b1df-4147-9ff1-eb39d5f5b3b8.png)
 
-![VersionHeaderTest2](https://user-images.githubusercontent.com/80381121/171401179-bf23750e-a0fd-4621-8974-64c3d6cefbe4.png)
+![VersionHeaderTest2](https://user-images.githubusercontent.com/80381121/171405426-f4378279-4721-489a-9ffa-f32219e25520.png)
 
 ### URL or Form parameter
 
