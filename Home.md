@@ -18,7 +18,7 @@ You can download **_Application Gateway_** application project from [this link](
 
 Once application setup is done, run the application and it will redirect you to login page as shown below,
 
-![LoginPage](https://user-images.githubusercontent.com/80381121/171158179-34717787-997a-4b51-ae2e-09e153b3c840.png)
+![LoginPageConsole](https://user-images.githubusercontent.com/80381121/171332311-606ed076-4937-4d62-86de-82883e1ff81d.png)
 
 Once you logged in, it will redirect you to Home page of appliaction.
 
