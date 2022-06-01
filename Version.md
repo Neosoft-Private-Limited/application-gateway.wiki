@@ -1,6 +1,10 @@
-## Version
+While working on an existing application or creating a new one, we may create multiple APIs that may be consumed by many clients. At some point in time we eventually run into the point where a breaking change might be inevitable. Due to this, we may need to provide more functionality in the existing APIs. However, existing API can be consumed by many clients so instead of replacing the existing API we would provide a _new version_ of our API so that consumers of the former model would be still served.
 
-API versioning is a way to smooth transition between releases smoothly. 
+**API versioning** is the process of iterating different versions of your API. Ultimately a part of API design, API versioning often accommodates API consumption changes, structural API shifts, and modifications to the underlying software or program which the API has been built upon.
+
+> Why is API versioning required?
+
+API versioning is required because it ensures _stability and reliability_. If you don't properly version APIs, it can have disastrous effects on _downstream products and services_.
 
 
 ### Header
