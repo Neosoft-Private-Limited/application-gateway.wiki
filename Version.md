@@ -41,7 +41,11 @@ Custom Headers are used for providing additional information, troubleshooting an
 
 Add version information in request header using the postman in order to test the API Versioning as shown below,
 
+_For version v1,_
+
 ![VersionHeaderTest1](https://user-images.githubusercontent.com/80381121/171401171-4bd6b203-b1df-4147-9ff1-eb39d5f5b3b8.png)
+
+_For version v2,_
 
 ![VersionHeaderTest2](https://user-images.githubusercontent.com/80381121/171405426-f4378279-4721-489a-9ffa-f32219e25520.png)
 
@@ -54,8 +58,11 @@ In this type, it _allows you to pass the version of the API as a parameter in th
 
 Run the API using the postman in order to test the API Versioning as shown below,
 
+_For version v1,_
+
 ![VersionURLTest1](https://user-images.githubusercontent.com/80381121/171401261-ddf18277-29b4-4f77-b619-5193bd72403c.png)
 
+_For version v2,_
 ![VersionURLTest2](https://user-images.githubusercontent.com/80381121/171401281-9136951f-123a-4bea-ad7d-7b4c1c70e372.png)
 
 ### First Part of Path
@@ -68,6 +75,10 @@ Using the URL path is the most straightforward approach and most commonly used a
 
 Run the API using the postman in order to test the API Versioning as shown below,
 
+_For version v1,_
+
 ![VersionPathTest1](https://user-images.githubusercontent.com/80381121/171401196-6a7a1bd8-066f-4784-b7f3-71a6bc45f022.png)
+
+_For version v2,_
 
 ![VersionPathTest2](https://user-images.githubusercontent.com/80381121/171401228-b12d60ea-dfeb-4a40-a684-7af7a7d4d146.png)
