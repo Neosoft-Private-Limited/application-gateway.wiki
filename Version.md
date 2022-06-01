@@ -11,7 +11,7 @@ API versioning is required because it ensures _stability and reliability_. If yo
 It can be done by using the following methods:
 
 * [Header](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#Header)
-* [URL or Form parameter]((https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#URL-or-Form-parameter)
+* [URL or Form parameter](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#URL-or-Form-parameter)
 * [First Part of Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#First-Part-of-Path)
 
 
