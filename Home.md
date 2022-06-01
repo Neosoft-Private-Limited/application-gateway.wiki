@@ -15,11 +15,3 @@ An e‑commerce site might use an Application Gateway to provide mobile clients 
 ### Application resource
 
 You can download **_Application Gateway_** application project from [this link](https://github.com/NeoSOFT-Technologies/application-gateway).
-
-Once application setup is done, run the application and it will redirect you to login page as shown below,
-
-![LoginPageConsole](https://user-images.githubusercontent.com/80381121/171332311-606ed076-4937-4d62-86de-82883e1ff81d.png)
-
-Once you logged in, it will redirect you to Home page of appliaction.
-
-![Dashboard](https://user-images.githubusercontent.com/80381121/171159223-ccf94795-c1f8-419d-9542-c8accd43f089.png)
