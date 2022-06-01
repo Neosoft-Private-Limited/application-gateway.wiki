@@ -16,6 +16,12 @@ It can be done by using the following methods:
 
 
 ### Header
+
+Custom Headers are used for providing additional information, troubleshooting and implementing server-side logic, etc. We will send the __version information in the custom header__ and check its value and return the response according to its value.
+
+Add version information in request header using the postman in order to test the API Versioning.
+(postman img)
+
 ### URL or Form parameter
 ### First Part of Path
 
