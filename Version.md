@@ -6,7 +6,11 @@ While working on an existing application or creating a new one, we may create mu
 
 API versioning is required because it ensures _stability and reliability_. If you don't properly version APIs, it can have disastrous effects on _downstream products and services_.
 
+#### API Versioning Ways
+
+It can be done by using the following methods:
 
 ### Header
-### First Part of Path
 ### URL or Form parameter
+### First Part of Path
+
