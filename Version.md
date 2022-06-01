@@ -26,8 +26,9 @@ Add version information in request header using the postman in order to test the
 
 In this type, it _allows you to pass the version of the API as a parameter in the URL_. Here is how the URL may look like.
 
-_https://dev-gateway.neosofttech.com/user?version=1_
-_https://dev-gateway.neosofttech.com/user?version=2_
+* https://dev-gateway.neosofttech.com/user?version=1
+* https://dev-gateway.neosofttech.com/user?version=2
+
 
 (postman img)
 
@@ -35,7 +36,7 @@ _https://dev-gateway.neosofttech.com/user?version=2_
 
 Using the URL path is the most straightforward approach and most commonly used as well. It gives a clean separation between different versions. Versions are explicitly mentioned in the URL of the API endpoints. Here is how it would look like.
 
-_https://dev-gateway.neosofttech.com/v1/user_
-_https://dev-gateway.neosofttech.com/v2/user_
+* https://dev-gateway.neosofttech.com/v1/user
+* https://dev-gateway.neosofttech.com/v2/user
 
 
