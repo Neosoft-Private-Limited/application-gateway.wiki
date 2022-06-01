@@ -53,8 +53,8 @@ _For version v2,_
 
 In this type, it _allows you to pass the version of the API as a parameter in the URL_. Here is how the URL may look like.
 
-* https://dev-gateway.neosofttech.com/versionapi/?version=1
-* https://dev-gateway.neosofttech.com/versionapi/?version=2
+* https://dev-gateway.neosofttech.com/versionapi/?version=v1
+* https://dev-gateway.neosofttech.com/versionapi/?version=v2
 
 Run the API using the postman in order to test the API Versioning as shown below,
 
