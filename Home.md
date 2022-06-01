@@ -15,3 +15,5 @@ An e‑commerce site might use an Application Gateway to provide mobile clients 
 ### Application resource
 
 You can download **_Application Gateway_** application project from [this link](https://github.com/NeoSOFT-Technologies/application-gateway).
+
+Guest credentials : 
