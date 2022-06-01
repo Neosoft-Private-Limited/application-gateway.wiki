@@ -19,9 +19,9 @@
 * [What is Quota?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Quota-Description)
 
 ### [Version (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version) 
-* [Header](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#header)
-* [URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#URL)
-* [Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#Path)
+* [Header](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#Header)
+* [URL or Form parameter](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#URL-or-Form-parameter)
+* [First Part of Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#First-Part-of-Path)
 
 
 
