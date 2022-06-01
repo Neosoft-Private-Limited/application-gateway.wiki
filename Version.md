@@ -53,8 +53,8 @@ _For version v2,_
 
 In this type, it _allows you to pass the version of the API as a parameter in the URL_. Here is how the URL may look like.
 
-* https://dev-gateway.neosofttech.com/user?version=1
-* https://dev-gateway.neosofttech.com/user?version=2
+* https://dev-gateway.neosofttech.com/versionapi/?version=1
+* https://dev-gateway.neosofttech.com/versionapi/?version=2
 
 Run the API using the postman in order to test the API Versioning as shown below,
 
@@ -70,8 +70,8 @@ _For version v2,_
 
 Using the URL path is the most straightforward approach and most commonly used as well. It gives a clean separation between different versions. Versions are explicitly mentioned in the URL of the API endpoints. Here is how it would look like.
 
-* https://dev-gateway.neosofttech.com/v1/user
-* https://dev-gateway.neosofttech.com/v2/user
+* https://dev-gateway.neosofttech.com/versionapi/v1/
+* https://dev-gateway.neosofttech.com/versionapi/v2/
 
 
 Run the API using the postman in order to test the API Versioning as shown below,
