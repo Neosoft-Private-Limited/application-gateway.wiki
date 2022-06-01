@@ -3,10 +3,10 @@
 ## [API Module (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Module)
 
 ### [Onboard API (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-API)
-* [API Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#API-Name)
-* [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#Listen-Path)
-* [API Status](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Api#API-Status)
-* [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Create-Apin#Target-URL)
+* [API Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-API#API-Name)
+* [Listen Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-API#Listen-Path)
+* [API Status](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-API#API-Status)
+* [Target URL](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-API#Target-URL)
 
 ### [Update API (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Update-API)
 
