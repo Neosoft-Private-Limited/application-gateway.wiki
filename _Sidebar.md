@@ -23,6 +23,7 @@
 * [URL or Form parameter](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#URL-or-Form-parameter)
 * [First Part of Path](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#First-Part-of-Path)
 
+### [CORS Options (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/CORS-Options) 
 
 
 ### [Authentication (Ankita & Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication)
