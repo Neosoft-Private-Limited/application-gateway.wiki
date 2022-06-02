@@ -25,6 +25,8 @@
 
 ### [CORS Options (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/CORS-Options) 
 
+### [Whitelisted and Blacklisted IPs (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Whitelisted-and-Blacklisted-IPs) 
+
 
 ### [Authentication (Ankita & Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication)
 * [Open(Keyless)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Keyless)
