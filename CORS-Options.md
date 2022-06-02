@@ -27,6 +27,7 @@ _Validation for duplicate Allowed Origins,_
 
 ![Cors3](https://user-images.githubusercontent.com/80381121/171623415-3ee5202c-7a29-42a2-99b0-663597b42378.png)
 
+
 _Validation for duplicate Allowed Methods,_
 
 ![Cors4](https://user-images.githubusercontent.com/80381121/171623434-9e7e86dc-ee3f-42e0-8fcb-480ca817b596.png)
