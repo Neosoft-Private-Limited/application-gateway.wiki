@@ -19,7 +19,15 @@ In update API page, there is one section name _Advanced Options_ in which **CORS
 * _We also have validation for each input field. No duplicate value should be added._
 * _Allowed origins field has URL validation._
 
-(img)
+_Validation for Allowed Origins,_
 
+![Cors2](https://user-images.githubusercontent.com/80381121/171623390-a167956e-55cd-4067-84ef-4838fae4f5eb.png)
 
+_Validation for duplicate Allowed Origins,_
+
+![Cors3](https://user-images.githubusercontent.com/80381121/171623415-3ee5202c-7a29-42a2-99b0-663597b42378.png)
+
+_Validation for duplicate Allowed Methods,_
+
+![Cors4](https://user-images.githubusercontent.com/80381121/171623434-9e7e86dc-ee3f-42e0-8fcb-480ca817b596.png)
 
