@@ -15,3 +15,11 @@ In update API page, there is one section name _Advanced Options_ in which **CORS
 * **Origin:** Indicates where a fetch originates from.
 
 
+**NOTE:** 
+* _We also have validation for each input field. No duplicate value should be added._
+* _Allowed origins field has URL validation._
+
+(img)
+
+
+
