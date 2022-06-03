@@ -12,7 +12,7 @@ If we click on _Enable Whitelisted IPs_ toggle button and add valid IP address, 
 
 Run the API using the postman in order to test the Whitelisted IPs and right output can be shown as below,
 
-![White Blacklist4](https://user-images.githubusercontent.com/80381121/171647930-d8005d21-50b3-48c9-b6c8-8ebd8ade1d1c.png)
+![White Blacklist4](https://user-images.githubusercontent.com/80381121/171860375-e088f11d-ab60-4e7c-b8bb-0cf622a624fc.png)
 
 
 
@@ -30,4 +30,4 @@ If we click on _Enable Blacklisted IPs_ toggle button and add valid IP address, 
 
 Run the API using the postman in order to test the Blacklisted IPs and it will throw an error stating **access from this IP has been disallowed**, as shown below,
 
-![White Blacklist6](https://user-images.githubusercontent.com/80381121/171648006-ab119ebd-6e08-4b8d-9fb4-3d05e70225af.png)
+![White Blacklist6](https://user-images.githubusercontent.com/80381121/171860470-f367568e-df82-43c2-80f1-38d1bc3f19c0.png)
