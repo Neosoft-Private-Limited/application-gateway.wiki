@@ -4,12 +4,12 @@ It is basically a process where the application, system or device makes sure tha
 
 We have implemented following authentication types in our application;
 
-* [Open(Keyless)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Open-(Keyless))
+* [Open(Keyless)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Open)
 * [Authentication Token](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Authentication-Token)
 * [OIDC(Open ID Connect)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Oidc)
 * [Mutual TLS](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#MTLS)
 
 
-### Open (Keyless)
+### Open(Keyless)
 
 ### Authentication Token
