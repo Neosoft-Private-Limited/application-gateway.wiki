@@ -19,4 +19,18 @@ An ID token is evidence of authentication; an access token is not. This is becau
 Access tokens exist to authorize access to resources, such as applications and servers, on a limited basis.
 
 
+In update API page, in Settings tab, there is one section name Authentication in which you can choose OIDC and it will look like below,
 
+img
+
+We can add Issuer, clientID and policy for selected API and table will be added as shown below,
+
+img
+
+#### Validations
+We have implemented some validations for this section.
+
+1. Issuer field has URL validation.
+1. We cannot add duplicate Issuers.
+1. We cannot add duplicate ClientIDs with same policy.
+1. If there is no policy for selected API, it will show No policy available.
