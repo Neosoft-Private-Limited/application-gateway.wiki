@@ -3,7 +3,7 @@
 
 > **How does OpenID Connect work?**
 
-img
+![OidcWorkflow](https://user-images.githubusercontent.com/80381121/172095993-5bb971aa-47f3-41fa-ba06-fe186172ce2d.png)
 
 * OIDC is based on OAuth and simply extends its capabilities. OAuth was originally designed to enable delegated access, allowing a user to sign into one application and receive access to another application.
 * The application starts with an OAuth flow that asks the user to authorize a request. As part of that flow, the client will include the OpenID Connect scope along with scopes for any additional information it wants about the user.
@@ -21,16 +21,23 @@ Access tokens exist to authorize access to resources, such as applications and s
 
 In update API page, in Settings tab, there is one section name Authentication in which you can choose OIDC and it will look like below,
 
-img
+![Oidc1](https://user-images.githubusercontent.com/80381121/172096020-616cd8fe-6542-42be-8ae1-1fd4f971fcb9.png)
 
 We can add Issuer, clientID and policy for selected API and table will be added as shown below,
 
-img
+![Oidc2](https://user-images.githubusercontent.com/80381121/172096022-c8539a50-6c47-4a26-b153-7aab8de83ce2.png)
 
 #### Validations
 We have implemented some validations for this section.
 
 1. Issuer field has URL validation.
+![Oidc3](https://user-images.githubusercontent.com/80381121/172096023-11211d45-dba9-402c-909e-db1ad11700b0.png)
 1. We cannot add duplicate Issuers.
+![Oidc4](https://user-images.githubusercontent.com/80381121/172096025-ee95db38-8e57-4495-ba36-334ff072490d.png)
 1. We cannot add duplicate ClientIDs with same policy.
+![Oidc5](https://user-images.githubusercontent.com/80381121/172096026-fc29f8bc-497f-4935-a05f-7a454d7c5134.png)
 1. If there is no policy for selected API, it will show No policy available.
+
+
+
+![Oidc6](https://user-images.githubusercontent.com/80381121/172096017-5557d1db-2b0b-460a-ad0f-9a75e9de51b7.png)
