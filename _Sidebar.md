@@ -46,7 +46,7 @@
 * [Per API Throttle(vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiThrottle)
 * [Path Based Permssion(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPathBasedPermission)
 
-### [For Policy](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy)
+### [For Policy(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy)
 * [Description(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PolicyDesc)
 
 ### [Key Configuration(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf)
