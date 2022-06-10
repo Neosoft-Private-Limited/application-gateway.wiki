@@ -61,5 +61,5 @@
 * [Per API Throttle(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPerApiThrottle)
 * [Path Based Permssion(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPathBasedPermission)
 
-### [Policy Configuration](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyConf)
+### [Policy Configuration(Alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyConf)
 * [Input Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyConf#PolicyConfDesc)
