@@ -38,8 +38,8 @@
 
 ### [For API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi)
 * [Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyDesc)
-* [Global Rate Limit and Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalRateLimit)
-* [Global Throttle](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalThrottle)
+* [Global Rate Limit and Quota (vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalRateLimit)
+* [Global Throttle (vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalThrottle)
 * [API Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#KeyApiVersion)
 * [Per API Rate Limit and Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiRateLimit)
 * [Per API Throttle](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiThrottle)
