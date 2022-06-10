@@ -41,8 +41,8 @@
 * [Global Rate Limit and Quota (vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalRateLimit)
 * [Global Throttle (vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalThrottle)
 * [API Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#KeyApiVersion)
-* [Per API Rate Limit and Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiRateLimit)
-* [Per API Throttle](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiThrottle)
+* [Per API Rate Limit and Quota (vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiRateLimit)
+* [Per API Throttle(vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiThrottle)
 * [Path Based Permssion](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPathBasedPermission)
 
 ### [For Policy](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy)
@@ -52,13 +52,13 @@
 * [Alias Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Alias)
 * [Expire](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Expire)
 
-## [Policy Module (Alfaiz & Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Policy-Module)
+## [Policy Module (Alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Policy-Module)
 
 ### [Access Rights](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight)
-* [API Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyApiVersion)
-* [Per API Rate Limit and Quota](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPerApiRateLimit)
-* [Per API Throttle](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPerApiThrottle)
-* [Path Based Permssion](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPathBasedPermission)
+* [API Version(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyApiVersion)
+* [Per API Rate Limit and Quota(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPerApiRateLimit)
+* [Per API Throttle(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPerApiThrottle)
+* [Path Based Permssion(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPathBasedPermission)
 
 ### [Policy Configuration](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyConf)
 * [Input Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/PolicyConf#PolicyConfDesc)
