@@ -37,7 +37,8 @@
 ## [Key Module (Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Module)
 
 ### [For API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi)
-* [Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyDesc)
+* [Description(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyDesc)
+* [ApiList(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyList)
 * [Global Rate Limit and Quota (vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalRateLimit)
 * [Global Throttle (vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalThrottle)
 * [API Version](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#KeyApiVersion)
@@ -48,7 +49,7 @@
 ### [For Policy](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy)
 * [Description](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PolicyDesc)
 
-### [Key Configuration](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf)
+### [Key Configuration(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf)
 * [Alias Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Alias)
 * [Expire](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Expire)
 
