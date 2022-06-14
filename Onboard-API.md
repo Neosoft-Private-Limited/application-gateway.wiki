@@ -10,7 +10,7 @@ That will redirect you to Create API page,
 
 **This page contains following fields,**
 
-### API name
+### API Name
 
 Every API should be assigned API name.
 
