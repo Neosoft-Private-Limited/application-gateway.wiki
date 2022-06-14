@@ -1,4 +1,4 @@
-Key module is basically an **_Key endpoint_** which can be configured with security and advanced features.API keys are alphanumeric string values that you distribute to users to grant access to API. User will hit this endpoint in order to  aauthenticate secured server API.
+Key module is basically an **_Key endpoint_** which can be configured with security and advanced features. API keys are alphanumeric string values that you distributed among the users to grant access to the authenticated APIs. User will hit this endpoint in order to  authorized secured server API.
 
 Once user login with guest credentials, it will redirect user to dashboard of application.
 
