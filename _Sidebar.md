@@ -46,7 +46,7 @@
 * [Per API Throttle(nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPerApiThrottle)
 * [Path Based Permssion(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPathBasedPermission)
 
-### [For Policy(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy)
+### [Onboard Key with Policy(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-Key-with-Policy)
 * [Description(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#Description)
 * [Policy List(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#Policy-List)
 * [Global Rate Limit And Quota(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#Global-Rate-Limit-And-Quota)
