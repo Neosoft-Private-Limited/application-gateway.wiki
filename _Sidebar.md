@@ -60,7 +60,8 @@
 
 ## [Policy Module (Alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Policy-Module)
 
-### [Access Rights](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight)
+### [Onboard Policy (Alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight)
+* [API Access Right(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyApiAccessRight)
 * [API Version(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyApiVersion)
 * [Per API Rate Limit and Quota(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPerApiRateLimit)
 * [Per API Throttle(alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/AccessRight#PolicyPerApiThrottle)
