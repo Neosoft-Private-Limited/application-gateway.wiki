@@ -20,5 +20,5 @@ When we select a policy all the configurations(rate Limit and quota) of that pol
 
 ![GlobalRateLimit](https://user-images.githubusercontent.com/92291258/173760498-af03cd17-ac56-4434-a6b1-11af7611f59d.jpg)
 
-in above image the policy have global configurations and rate limit quota and throttle is shown which we cannot edit.
+in above image the policy have global configurations and as mentioned above we cannot edit it.
 
