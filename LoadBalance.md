@@ -8,11 +8,11 @@ This is the Round-Robin LoadBalancing component.
 
 ![Load](https://user-images.githubusercontent.com/87525401/173761546-ce5bab03-b94c-4500-baa2-9b776338adfa.PNG)
 
- Here we can add the Upstream Url for LoadBalancing.
+ Here you can add the Upstream Url for LoadBalancing.
 
 ![AddDisable](https://user-images.githubusercontent.com/87525401/173764678-35788a2b-5ddf-43b5-8e06-6140e8ec2159.png)
 
-As we can see the add button for adding the Url in the list is disabled we can't add an empty text to the list.
+As you can see the add button for adding the Url in the table is disabled. You can't add an empty text to the table.
 
   _We also have validation for Url._ 
 
@@ -25,6 +25,15 @@ As we can see the add button for adding the Url in the list is disabled we can't
  The URL is added to the table below after clicking on the add button.
 
 ![loadurl](https://user-images.githubusercontent.com/87525401/173767317-40e3657c-0aca-4df3-a3b4-e77bc27a11f3.PNG)
+
+ You can't add the same URL again to the table. If you try to add so it will show the error.
+
+Image
+
+You can delete the added URL from the table by clicking on the delete icon.
+
+![deleteicon](https://user-images.githubusercontent.com/87525401/173772915-f33dba6b-8a1f-4eb0-bb8b-4eb084c02c84.PNG) 
+
 
 
 
