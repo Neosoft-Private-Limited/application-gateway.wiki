@@ -36,7 +36,7 @@
 
 ## [Key Module (Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Module)
 
-### [For API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi)
+### [Access Rights(Api)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi)
 * [Description(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyDesc)
 * [ApiList(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyList)
 * [Global Rate Limit and Quota (nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalRateLimit)
