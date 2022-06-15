@@ -14,6 +14,7 @@ For creating key on APIs you need to switch to ChooseApi tab.
 ![switchAlert1](https://user-images.githubusercontent.com/88362571/173864675-76037426-3e8b-4004-9520-93b306bbe81b.PNG)
 
 With the help of ChooseApi page you will be able to add key to API.
+
 ![chooseApi2](https://user-images.githubusercontent.com/88362571/173863407-aba6f9f2-d0ae-429a-8150-1c4549df75.png)
 
 **This page contains following fields,**
