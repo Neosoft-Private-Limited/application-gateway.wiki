@@ -47,10 +47,10 @@
 * [Path Based Permssion(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyPathBasedPermission)
 
 ### [For Policy(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy)
-* [Description(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PolicyDesc)
-* [Policy List(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PolicyList)
-* [Global Rate Limit And Quota(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#GlobalRateLimit)
-* [Per Api Rate Limit And Quota(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PerApiRateLimit)
+* [Description(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#Description)
+* [Policy List(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#Policy-List)
+* [Global Rate Limit And Quota(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#Global-Rate-Limit)
+* [PerApi Rate Limit And Quota(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PerApi-Rate-Limit)
 
 ### [Key Configuration(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf)
 * [Alias Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Alias)
