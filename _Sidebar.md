@@ -50,9 +50,7 @@
 * [Description(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PolicyDesc)
 * [Policy List(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PolicyList)
 * [Global Rate Limit And Quota(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#GlobalRateLimit)
-* [Global Throttle(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#GlobalThrottle)
 * [Per Api Rate Limit And Quota(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PerApiRateLimit)
-* [Per Api Throttle(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PerApiThrottle)
 
 ### [Key Configuration(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf)
 * [Alias Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Alias)
