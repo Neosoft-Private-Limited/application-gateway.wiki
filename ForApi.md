@@ -1,3 +1,6 @@
+
+> **How to Create Key on API ?**
+
 ## Choose Api
 
 ### Description
@@ -10,4 +13,12 @@ For creating key on APIs you need to switch to ChooseApi tab.
 * You can create key either on existing Policy or an existing APIs, so if you click on confirm you will be able to add key to API.
 
 ![switchAlert1](https://user-images.githubusercontent.com/88362571/173864675-76037426-3e8b-4004-9520-93b306bbe81b.PNG)
+
+**This page contains following fields,**
+
+### Add API Access Rights
+
+### Global Limits and Quotas
+
+### Api Access
 
