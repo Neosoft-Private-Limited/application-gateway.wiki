@@ -11,4 +11,4 @@ Once user login with guest credentials, it will redirect user to dashboard of ap
 
 Open Gateway dropdown and click on Keys, it will take you to Key list.
 
-![KeyListNavigate](https://user-images.githubusercontent.com/80381121/171161678-2215594e-4ed2-4883-bf0c-19af931fbda3.png)
+![KeyListNavigate](https://user-images.githubusercontent.com/42858836/173757335-c861167c-52db-4d4d-82e5-299730891a7a.png)
