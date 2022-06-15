@@ -1,3 +1,12 @@
 A Policy module incorporates several security options that can be applied to an API key. It acts as a template that can override individual sections of an API key (or identity).
 
 Once user login with guest credentials, it will redirect user to dashboard of application.
+
+![LoginPageConsole](https://user-images.githubusercontent.com/80381121/171332311-606ed076-4937-4d62-86de-82883e1ff81d.png)
+
+![Dashboard](https://user-images.githubusercontent.com/80381121/171159223-ccf94795-c1f8-419d-9542-c8accd43f089.png)
+
+
+> **How to Navigate to API List?**
+
+Open Gateway dropdown and click on APIs, it will take you to API list.
