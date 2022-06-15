@@ -30,8 +30,7 @@ As you can see the add button for adding the Url in the table is disabled. You c
 
 Image
 
-You can delete the added URL from the table by clicking on the delete icon.
-
+**You can delete the added URL from the table by clicking on the delete icon.**
 ![deleteicon](https://user-images.githubusercontent.com/87525401/173772915-f33dba6b-8a1f-4eb0-bb8b-4eb084c02c84.PNG) 
 
 
