@@ -11,6 +11,6 @@ Once user login with guest credentials, it will redirect user to dashboard of ap
 
 Open Gateway dropdown and click on APIs, it will take you to API list.
 
-![policy](https://user-images.githubusercontent.com/42858836/173756694-e65bb50b-f1b1-4640-aca5-aa66b36b6f92.png)
+![ApiListNavigate](https://user-images.githubusercontent.com/80381121/171161678-2215594e-4ed2-4883-bf0c-19af931fbda3.png)
 
 
