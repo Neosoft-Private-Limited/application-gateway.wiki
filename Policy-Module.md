@@ -7,6 +7,6 @@ Once user login with guest credentials, it will redirect user to dashboard of ap
 ![Dashboard](https://user-images.githubusercontent.com/80381121/171159223-ccf94795-c1f8-419d-9542-c8accd43f089.png)
 
 
-> **How to Navigate to API List?**
+> **How to Navigate to Policy List?**
 
-Open Gateway dropdown and click on APIs, it will take you to API list.
+Open Gateway dropdown and click on Policy, it will take you to Policy list.
