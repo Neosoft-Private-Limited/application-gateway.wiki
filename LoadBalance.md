@@ -4,7 +4,11 @@ Application Gateway supports round-robin load-balancing. This means that Applica
  
 This can be very useful in microservice architectures where clusters of specialized services are launched for high availability.
 
+This is the Round-Robin LoadBalancing component.
+
 ![Load](https://user-images.githubusercontent.com/87525401/173761546-ce5bab03-b94c-4500-baa2-9b776338adfa.PNG)
+
+
 
 ### Weighting
  
