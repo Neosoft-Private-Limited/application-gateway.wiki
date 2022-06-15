@@ -9,4 +9,4 @@ Once user login with guest credentials, it will redirect user to dashboard of ap
 
 > **How to Navigate to Policy List?**
 
-Open Gateway dropdown and click on Policy, it will take you to Policy list.
+Open Gateway dropdown and click on Policies, it will take you to Policy list.
