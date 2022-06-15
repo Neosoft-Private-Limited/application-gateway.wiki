@@ -14,9 +14,15 @@ This is the Round-Robin LoadBalancing component.
 
 As we can see the add button for adding the Url in the list is disabled we can't add an empty text to the list.
 
-_We also have validation for Url._ 
+  _We also have validation for Url._ 
 
 ![ValidationUrl](https://user-images.githubusercontent.com/87525401/173765869-a0ce08ca-a080-4558-8a7e-4fa2fb9047db.PNG)
+
+For adding the upstream url.Write the upstream target url in the text field and click on the add button.
+
+![loadurl](https://user-images.githubusercontent.com/87525401/173767317-40e3657c-0aca-4df3-a3b4-e77bc27a11f3.PNG)
+
+
 
 ### Weighting
  
