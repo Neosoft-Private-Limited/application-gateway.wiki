@@ -7,6 +7,6 @@ Open Gateway dropdown and click on Keys, it will take you to API list. Then clic
 
 That will redirect you to Create Key for Api page,
 
-Discription
+### Discription
 
 **This page contains following fields,**
