@@ -4,6 +4,8 @@ Application Gateway supports round-robin load-balancing. This means that Applica
  
 This can be very useful in microservice architectures where clusters of specialized services are launched for high availability.
 
+![Load](https://user-images.githubusercontent.com/87525401/173761546-ce5bab03-b94c-4500-baa2-9b776338adfa.PNG)
+
 ### Weighting
  
 The Application Gateway allows you to control the weighting of the upstreams when using load balancing functionality. For example, you can now configure Application Gateway to send 20% of traffic to one upstream, with 80% to another upstream service.
