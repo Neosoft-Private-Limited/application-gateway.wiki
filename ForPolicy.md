@@ -2,7 +2,7 @@
 
 ### Description
 
-While creating a key we have two options, we can create key with API or with policy here we are creating key with policy, when we create key with policy all the configurations of policy will be applied to key.
+While creating a key we have two options, we can create key with API or with policy. Here we are creating key with policy, when we create key with policy all the configurations of policy will be applied to key.
 
 To create key with policy we need to select apply policy tab.
 
@@ -22,3 +22,10 @@ When we select a policy all the configurations(rate Limit and quota) of that pol
 
 in above image the policy have global configurations and as mentioned above we cannot edit it.
 
+### PerApi Rate Limit And Quota
+
+here we have selected a policy which have PerApi configurations which is shown below
+
+![PerApiRateLimit](https://user-images.githubusercontent.com/92291258/173760501-94bc74c8-a019-46f1-ad37-ef82244d6b43.jpg)
+
+in above image the policy have PerApi configurations.
