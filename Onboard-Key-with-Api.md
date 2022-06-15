@@ -3,7 +3,7 @@
 
 Open Gateway dropdown and click on Keys, it will take you to API list. Then click on **_Create Key_** button.
 
-![CreateKey](https://user-images.githubusercontent.com/80381121/171160436-e44064e9-3f60-4f73-a3c8-8765e766f47634.png)
+![createKey](https://user-images.githubusercontent.com/88362571/173773889-08c034f5-b626-474e-881a-f32ee02a16eb.png)
 
 That will redirect you to Create Key for Api page,
 
