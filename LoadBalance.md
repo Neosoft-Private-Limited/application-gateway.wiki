@@ -8,7 +8,7 @@ This is the Round-Robin LoadBalancing component.
 
 ![Load](https://user-images.githubusercontent.com/87525401/173761546-ce5bab03-b94c-4500-baa2-9b776338adfa.PNG)
 
-  We can add the Upstream Url here for LoadBalancing.
+ Here we can add the Upstream Url for LoadBalancing.
 
 ![AddDisable](https://user-images.githubusercontent.com/87525401/173764678-35788a2b-5ddf-43b5-8e06-6140e8ec2159.png)
 
