@@ -10,7 +10,7 @@ This is the Round-Robin LoadBalancing component.
 
   We can add the Upstream Url here for LoadBalancing.
 
-![AddDisable](https://user-images.githubusercontent.com/87525401/173764267-ab7e0e7b-a42f-4f51-85c1-ad1fc9d29e65.png)
+![AddDisable](https://user-images.githubusercontent.com/87525401/173764678-35788a2b-5ddf-43b5-8e06-6140e8ec2159.png)
 
 As we can see the add button for adding the Url in the list is disabled we can't add an empty text to the list.
 
