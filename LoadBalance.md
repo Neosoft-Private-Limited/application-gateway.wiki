@@ -14,6 +14,10 @@ This is the Round-Robin LoadBalancing component.
 
 As we can see the add button for adding the Url in the list is disabled we can't add an empty text to the list.
 
+_We also have validation for Url._ 
+
+![ValidationUrl](https://user-images.githubusercontent.com/87525401/173765869-a0ce08ca-a080-4558-8a7e-4fa2fb9047db.PNG)
+
 ### Weighting
  
 The Application Gateway allows you to control the weighting of the upstreams when using load balancing functionality. For example, you can now configure Application Gateway to send 20% of traffic to one upstream, with 80% to another upstream service.
