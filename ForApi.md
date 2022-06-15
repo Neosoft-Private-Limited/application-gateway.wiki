@@ -6,4 +6,4 @@ While creating a key you have two options. You have the option to add your new k
 
 For creating key on APIs we need to switch to ChooseApi Tab.
 
-![applyPolicy](https://user-images.githubusercontent.com/92291258/173759739-988c2485-0e6d-466a-9c34-63fa32c1f6d5.jpg)
+![chooseApi](https://user-images.githubusercontent.com/88362571/173862365-1a937966-1405-417e-9ed1-33bd78f5555b.png)
