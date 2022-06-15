@@ -7,5 +7,6 @@ While creating a key you have two options. You have the option to add your new k
 For creating key on APIs we need to switch to ChooseApi Tab.
 ![chooseApi1](https://user-images.githubusercontent.com/88362571/173863407-aba6f9f2-d0ae-429a-8150-1c4549df75e5.png)
 
+You can create key either on existing Policy or an existing APIs, so if you click on confirm you will be able to add key to API.
 ![switchAlert1](https://user-images.githubusercontent.com/88362571/173864675-76037426-3e8b-4004-9520-93b306bbe81b.PNG)
 
