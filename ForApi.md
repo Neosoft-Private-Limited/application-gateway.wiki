@@ -6,3 +6,6 @@ While creating a key you have two options. You have the option to add your new k
 
 For creating key on APIs we need to switch to ChooseApi Tab.
 ![chooseApi1](https://user-images.githubusercontent.com/88362571/173863407-aba6f9f2-d0ae-429a-8150-1c4549df75e5.png)
+
+![switchAlert1](https://user-images.githubusercontent.com/88362571/173864675-76037426-3e8b-4004-9520-93b306bbe81b.PNG)
+
