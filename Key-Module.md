@@ -1,4 +1,5 @@
 Key module is basically an **_Key endpoint_** which can be configured with security and advanced features. API keys are alphanumeric string values that you distributed among the users to grant access to the authenticated APIs. User will hit this endpoint in order to  authorized secured server API.
+All keys that are used to access services via Application correspond to a session object that informs Application about the context of this particular token, like access rules and rate/quota allowance.
 
 Once user login with guest credentials, it will redirect user to dashboard of application.
 
