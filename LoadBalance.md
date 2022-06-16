@@ -28,7 +28,7 @@ As you can see the add button for adding the Url in the table is disabled. You c
 
  You can't add the same URL again to the table. If you try to add so it will show the error.
 
-Image
+![ErrorAddUrl](https://user-images.githubusercontent.com/87525401/174005027-b78b3fc1-0698-4968-b75b-f54c4978816d.PNG)
 
 **You can delete the added URL from the table by clicking on the delete icon.**
 ![deleteicon](https://user-images.githubusercontent.com/87525401/173772915-f33dba6b-8a1f-4eb0-bb8b-4eb084c02c84.PNG) 
