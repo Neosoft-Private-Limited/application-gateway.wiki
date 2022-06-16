@@ -40,5 +40,5 @@ As you can see the add button for adding the Url in the table is disabled. You c
  
 The Application Gateway allows you to control the weighting of the upstreams when using load balancing functionality. For example, you can now configure Application Gateway to send 20% of traffic to one upstream, with 80% to another upstream service.
 
-![weighting1](https://user-images.githubusercontent.com/87525401/174012206-537737cd-a61e-43fd-8857-16f4b9377847.PNG)
+![weighting2](https://user-images.githubusercontent.com/87525401/174012828-faad8457-a905-47c1-a193-b10b9a46c5d1.PNG)
 
