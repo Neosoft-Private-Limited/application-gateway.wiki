@@ -7,7 +7,7 @@ We have implemented following authentication types in our application,
 * [Open(Keyless)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Open(Keyless))
 * [Authentication Token](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Authentication-Token)
 * [OIDC(Open ID Connect)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Oidc)
-* [Mutual TLS](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#MTLS)
+* [Mutual TLS](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Mutual-TLS)
 
 
 ### Open(Keyless)
