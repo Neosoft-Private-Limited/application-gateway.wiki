@@ -32,7 +32,7 @@
 * [Open(Keyless) (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Open(Keyless))
 * [Authentication Token](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#Authentication-Token)
 * [OIDC(Open ID Connect) (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Oidc)
-* [Mutual TLS (Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Authentication#MTLS)
+* [Mutual TLS (Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Mutual-TLS)
 
 ## [Key Module (Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Module)
 
