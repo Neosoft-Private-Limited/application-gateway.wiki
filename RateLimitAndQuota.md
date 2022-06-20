@@ -32,6 +32,7 @@ You can also disable the Quota. This means the user can send an unlimited reques
 
 If you disable the Quota on **Api-level**, the Quota applied in the key and policy level will not work.
 
+![quota](https://user-images.githubusercontent.com/87525401/174582860-c72c42ec-0ab5-47ba-b06f-d9f77f99b82f.PNG)
 
 
 
