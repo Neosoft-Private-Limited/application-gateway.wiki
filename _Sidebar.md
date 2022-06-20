@@ -16,7 +16,7 @@
 
 ### [Rate Limit & Quota (Himani)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota)
 * [What is Rate Limit?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Rate-Limit-Description)
-* [What is Quota?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Quota-Description)
+* [What is Quota?](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/RateLimitAndQuota#Quotas)
 
 ### [Version (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version) 
 * [Header](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Version#Header)
