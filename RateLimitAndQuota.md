@@ -24,9 +24,9 @@ _We also have validation for RateLimit._
 
 ## Quotas
 
-A quota is similar to a rate limit, as it allows a certain number of requests through in a time period. However traditionally these periods are much longer.
+A quota is similar to a rate limit, as it allows a certain number of requests through in a time period. However, traditionally these periods are much longer.
 
-For example, if you would like to have a user only have 10,000 requests to the API per month, you can create a key that has no rate limiting but will disallow access once the quota is empty. Tyk will automatically reset the quota if the time limit on reset has been exceeded.
+For example, if you would like to have a user only have 10,000 requests to the API per month, you can create a key that has no rate limiting but will disallow access once the quota is empty. Application Gateway will automatically reset the quota if the time limit on reset has been exceeded.
 
 
 
