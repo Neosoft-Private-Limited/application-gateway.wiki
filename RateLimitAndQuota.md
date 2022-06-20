@@ -12,6 +12,7 @@ This means that the user will be able to successfully call the API up to 10 time
 ![RateLimit1](https://user-images.githubusercontent.com/87525401/174574440-686b1e8c-294e-4d16-84e7-6a529536bc43.PNG)
 
 You can also disable the Rate Limit. This means the user can send an unlimited request to the API.
+
 If you disable the rate limit on **Api-level**, the rate limit applied in the key and policy will not work.
 
 ![disablerate](https://user-images.githubusercontent.com/87525401/174578341-ec53f87f-f896-4f73-9b93-df572dba4a4f.PNG)
