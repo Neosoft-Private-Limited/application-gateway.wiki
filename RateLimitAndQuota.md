@@ -18,6 +18,10 @@ If you disable the rate limit on **Api-level**, the rate limit applied in the ke
 
 ![disablerate](https://user-images.githubusercontent.com/87525401/174578341-ec53f87f-f896-4f73-9b93-df572dba4a4f.PNG)
 
+_We also have validation for RateLimit._
+
+![ValidationRate](https://user-images.githubusercontent.com/87525401/174579389-147bc136-1e20-48ce-8d2a-638cd30edf7d.PNG)
+
 
 
 
