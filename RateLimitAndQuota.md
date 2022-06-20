@@ -14,7 +14,7 @@ This means that the user will be able to successfully call the API up to 10 time
 
 You can also disable the Rate Limit. This means the user can send an unlimited request to the API.
 
-If you disable the rate limit on **Api-level**, the rate limit applied in the key and policy will not work.
+If you disable the rate limit on **Api-level**, the rate limit applied in the key and policy level will not work.
 
 ![disablerate](https://user-images.githubusercontent.com/87525401/174578341-ec53f87f-f896-4f73-9b93-df572dba4a4f.PNG)
 
@@ -27,6 +27,10 @@ _We also have validation for RateLimit._
 A quota is similar to a rate limit, as it allows a certain number of requests through in a time period. However, traditionally these periods are much longer.
 
 For example, if you would like to have a user only have 10,000 requests to the API per month, you can create a key that has no rate limiting but will disallow access once the quota is empty. Application Gateway will automatically reset the quota if the time limit on reset has been exceeded.
+
+You can also disable the Quota. This means the user can send an unlimited request to the API.
+
+If you disable the Quota on **Api-level**, the Quota applied in the key and policy level will not work.
 
 
 
