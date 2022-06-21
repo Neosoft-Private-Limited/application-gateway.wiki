@@ -32,3 +32,6 @@ After uploading the certificate, you can see the certificate Id on the left-hand
 By clicking on the + button the certificate gets added to the right-hand-side table and you can add that certificate to your API.
 
 ![righttable](https://user-images.githubusercontent.com/87525401/174813048-b48dca3d-c30f-4524-816b-15d1af59cf81.PNG)
+
+****You can also remove the certificate from your API by clicking on the - button on the right-hand-side table.****
+
