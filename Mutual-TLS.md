@@ -1,8 +1,10 @@
 ## Mutual TLS
 
-Mutual TLS is a common security practice that uses client TLS certificates to provide an additional layer of protection, allowing cryptographically verify the client information.
+Mutual TLS is a common security practice that uses client TLS certificates to provide an additional layer of protection, allowing cryptographically verifying the client information.
 
 In most cases when you try to access a secured HTTPS/TLS endpoint, you experience only the client-side check of the server certificate. The purpose of this check is to ensure that no fraud is involved and the data transfer between the client and server is encrypted. 
 
 In fact, the TLS standard allows specifying the client certificate as well, so the server can accept connections only for clients with certificates registered with the server certificate authority, or provide additional security checks based on the information stored in the client certificate.
 This is what we call “Mutual TLS” - when both sides of the connection verify certificates.
+
+![mtls](https://user-images.githubusercontent.com/87525401/174809759-a8b88e60-ae3f-4a5e-af2c-afef3669ffe9.PNG)
