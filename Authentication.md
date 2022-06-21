@@ -17,8 +17,13 @@ Open (Keyless) authentication provides authentication without performing any typ
 
 Open access is very useful for situations where analytics is the key reason for tracking usage, using the node as a reverse logging proxy, since it adds extremely low latency to proxied requests. It can offer a great way to monitor how an API is being used by existing users without having to use a key store.
 
-_Keyless access will allow all requests through. All access control, versioning, quotas and rate limiting will not be possible as individual sessions are not identified._
+_Keyless access will allow all requests through. All access control, versioning, quotas, and rate limiting will not be possible as individual sessions are not identified._
 
 
 
 ### Authentication Token
+
+Application Gateway provides authentication token access as one of the most convenient building blocks for managing the security of your API. 
+Authentication tokens are added to a request as a header or as a query parameter.
+
+These tokens are used as part of the _Authorization _ header.
