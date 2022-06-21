@@ -12,6 +12,7 @@ Rate limits are calculated in Requests Per Second (RPS). For example, let’s sa
 
 This means that the user will be able to successfully call the API up to 10 times within any 60 second interval and after that, the user will get an error stating their rate limit has been exceeded if they call it an 11th time within that time frame.
 
+
 ![errorRate](https://user-images.githubusercontent.com/87525401/174730427-2fcfb850-00d2-43c4-8db8-07656439aed5.PNG)
 
 You can also disable the Rate Limit. This means the user can send an unlimited request to the API.
