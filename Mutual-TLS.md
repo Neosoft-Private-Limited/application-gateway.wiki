@@ -16,11 +16,19 @@ You can add the certificate by clicking on the Add Certificate.
 
 Upload the certificate from here.
 
-![mtlscertificate](https://user-images.githubusercontent.com/87525401/174811103-f171de20-e6f3-4b23-8a43-a656f10d1a70.PNG)
+![add](https://user-images.githubusercontent.com/87525401/174816099-9c372b9c-9cfc-4848-8e2d-48d9f4c5c7b9.PNG)
+
+It only except a .pem type certificate.
+
+![pemerror](https://user-images.githubusercontent.com/87525401/174818426-ca14bc62-beaa-4169-b836-cc9cf5a69270.PNG)
 
 After uploading the certificate, you can see the certificate Id on the left-hand-side table.
 
 ![table](https://user-images.githubusercontent.com/87525401/174812237-8edd309f-7f11-4fd1-86b9-8edf0660b745.PNG)
+
+You can't add the same certificate again. It will show the error.
+
+![errorALready](https://user-images.githubusercontent.com/87525401/174817354-6295fd27-1793-4f82-96ab-d5347ef75f25.PNG)
 
 By clicking on the + button the certificate gets added to the right-hand-side table and you can add that certificate to your API.
 
