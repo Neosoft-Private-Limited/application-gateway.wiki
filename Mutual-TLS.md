@@ -7,7 +7,7 @@ In most cases when you try to access a secured HTTPS/TLS endpoint, you experienc
 In fact, the TLS standard allows specifying the client certificate as well, so the server can accept connections only for clients with certificates registered with the server certificate authority, or provide additional security checks based on the information stored in the client certificate.
 This is what we call “Mutual TLS” - when both sides of the connection verify certificates.
 
-In Application Gateway, you can enable MTLS by clicking on the toggle on the Authentication mode.
+In Application Gateway, you can enable MTLS by going to the update API page, in the Settings tab, there is one section name Authentication in which you can click on the toggle _Enable Mutual TLS_.
 
 ![mtls](https://user-images.githubusercontent.com/87525401/174809759-a8b88e60-ae3f-4a5e-af2c-afef3669ffe9.PNG)
 
