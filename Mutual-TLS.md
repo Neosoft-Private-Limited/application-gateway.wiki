@@ -34,6 +34,10 @@ By clicking on the **'+'** button the certificate gets added to the right-hand-s
 
 ![righttable](https://user-images.githubusercontent.com/87525401/174813048-b48dca3d-c30f-4524-816b-15d1af59cf81.PNG)
 
+You can also add the certificate to the API, which you have already uploaded by adding the Id in the certificate ID section.
+
+![newcer](https://user-images.githubusercontent.com/87525401/174820097-5131630f-ee9e-43a5-9904-c25aaa8df2c5.PNG)
+
 You can not add the same certificate again. It will show the error.
 
 ![selected](https://user-images.githubusercontent.com/87525401/174814013-11f04141-2d8f-4504-a022-20741a955583.PNG)
