@@ -18,4 +18,10 @@ Upload the certificate from here.
 
 ![mtlscertificate](https://user-images.githubusercontent.com/87525401/174811103-f171de20-e6f3-4b23-8a43-a656f10d1a70.PNG)
 
-![mtlscer](https://user-images.githubusercontent.com/87525401/174811510-52f4129f-5a1a-46fe-b44d-4ff65b5e4f96.PNG)
+After uploading the certificate, you can see the certificate Id on the left-hand-side table.
+
+![table](https://user-images.githubusercontent.com/87525401/174812237-8edd309f-7f11-4fd1-86b9-8edf0660b745.PNG)
+
+By clicking on the + button the certificate gets added to the right-hand-side table and you can add that certificate to your API.
+
+![righttable](https://user-images.githubusercontent.com/87525401/174813048-b48dca3d-c30f-4524-816b-15d1af59cf81.PNG)
