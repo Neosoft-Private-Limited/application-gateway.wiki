@@ -26,4 +26,6 @@ _Keyless access will allow all requests through. All access control, versioning,
 Application Gateway provides authentication token access as one of the most convenient building blocks for managing the security of your API. 
 Authentication tokens are added to a request as a header or as a query parameter.
 
-These tokens are used as part of the _Authorization _ header.
+These tokens are used as part of the _Authorization _header.
+
+![Authentication1](https://user-images.githubusercontent.com/87525401/174790647-a7b34924-d3e3-4e84-a204-4638a6f28008.PNG)
