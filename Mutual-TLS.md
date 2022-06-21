@@ -7,4 +7,13 @@ In most cases when you try to access a secured HTTPS/TLS endpoint, you experienc
 In fact, the TLS standard allows specifying the client certificate as well, so the server can accept connections only for clients with certificates registered with the server certificate authority, or provide additional security checks based on the information stored in the client certificate.
 This is what we call “Mutual TLS” - when both sides of the connection verify certificates.
 
+
 ![mtls](https://user-images.githubusercontent.com/87525401/174809759-a8b88e60-ae3f-4a5e-af2c-afef3669ffe9.PNG)
+
+You can add the certificate by clicking on the Add Certificate.
+
+![mtlsnew](https://user-images.githubusercontent.com/87525401/174810783-c4ff3445-fd89-4bb9-b336-ce70815072e0.PNG)
+
+Upload the certificate from here.
+
+![mtlscertificate](https://user-images.githubusercontent.com/87525401/174811103-f171de20-e6f3-4b23-8a43-a656f10d1a70.PNG)
