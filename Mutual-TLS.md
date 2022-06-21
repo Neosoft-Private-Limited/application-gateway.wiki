@@ -14,6 +14,13 @@ You can add the certificate by clicking on the Add Certificate.
 
 ![mtlsnew](https://user-images.githubusercontent.com/87525401/174810783-c4ff3445-fd89-4bb9-b336-ce70815072e0.PNG)
 
+You can not add the same certificate again. It will show the error.
+
+![selected](https://user-images.githubusercontent.com/87525401/174814013-11f04141-2d8f-4504-a022-20741a955583.PNG)
+
+
+
+
 Upload the certificate from here.
 
 ![mtlscertificate](https://user-images.githubusercontent.com/87525401/174811103-f171de20-e6f3-4b23-8a43-a656f10d1a70.PNG)
