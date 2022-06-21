@@ -38,5 +38,5 @@ You can not add the same certificate again. It will show the error.
 
 ![selected](https://user-images.githubusercontent.com/87525401/174814013-11f04141-2d8f-4504-a022-20741a955583.PNG)
 
-****You can also remove the certificate from your API by clicking on the _'-'_ button on the right-hand-side table.****
+****You can also remove the certificate from your API by clicking on the _"-"_ button on the right-hand-side table.****
 
