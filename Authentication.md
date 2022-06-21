@@ -19,6 +19,8 @@ Open access is very useful for situations where analytics is the key reason for 
 
 _Keyless access will allow all requests through. All access control, versioning, quotas, and rate limiting will not be possible as individual sessions are not identified._
 
+![OpenKey](https://user-images.githubusercontent.com/87525401/174791033-7b647051-ddd0-47e5-ba0e-a516ff098291.PNG)
+
 
 
 ### Authentication Token
