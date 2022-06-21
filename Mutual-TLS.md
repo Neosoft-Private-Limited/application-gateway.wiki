@@ -30,7 +30,7 @@ You can't add the same certificate again. It will show the error.
 
 ![errorALready](https://user-images.githubusercontent.com/87525401/174817354-6295fd27-1793-4f82-96ab-d5347ef75f25.PNG)
 
-By clicking on the + button the certificate gets added to the right-hand-side table and you can add that certificate to your API.
+By clicking on the **+** button the certificate gets added to the right-hand-side table and you can add that certificate to your API.
 
 ![righttable](https://user-images.githubusercontent.com/87525401/174813048-b48dca3d-c30f-4524-816b-15d1af59cf81.PNG)
 
@@ -38,5 +38,5 @@ You can not add the same certificate again. It will show the error.
 
 ![selected](https://user-images.githubusercontent.com/87525401/174814013-11f04141-2d8f-4504-a022-20741a955583.PNG)
 
-****You can also remove the certificate from your API by clicking on the - button on the right-hand-side table.****
+****You can also remove the certificate from your API by clicking on the _-_ button on the right-hand-side table.****
 
