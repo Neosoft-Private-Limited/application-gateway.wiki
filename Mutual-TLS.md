@@ -18,13 +18,13 @@ Upload the certificate from here.
 
 ![add](https://user-images.githubusercontent.com/87525401/174816099-9c372b9c-9cfc-4848-8e2d-48d9f4c5c7b9.PNG)
 
-It only except a .pem type certificate.
-
-![pemerror](https://user-images.githubusercontent.com/87525401/174818426-ca14bc62-beaa-4169-b836-cc9cf5a69270.PNG)
-
 After uploading the certificate, you can see the certificate Id on the left-hand-side table.
 
 ![table](https://user-images.githubusercontent.com/87525401/174812237-8edd309f-7f11-4fd1-86b9-8edf0660b745.PNG)
+
+It only except a .pem type certificate.
+
+![pemerror](https://user-images.githubusercontent.com/87525401/174818426-ca14bc62-beaa-4169-b836-cc9cf5a69270.PNG)
 
 You can't add the same certificate again. It will show the error.
 
