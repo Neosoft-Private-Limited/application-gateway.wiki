@@ -1,5 +1,11 @@
 > **How to Create API ?**
 
+Acceptance criteria to be added
+
+
+[![VSIX](https://user-images.githubusercontent.com/80381121/131610265-7fd6c1b1-42bf-4a48-a036-68e78a50b9d8.png)](https://user-images.githubusercontent.com/80381121/174956851-fa52d8a8-d78e-4b8f-97aa-6428df04be6c.mp4)
+
+
 Open Gateway dropdown and click on APIs, it will take you to API list. Then click on **_Create API_** button.
 
 ![CreateApi](https://user-images.githubusercontent.com/80381121/171160436-e44064e9-3f60-4f73-a3c8-8765e766f476.png)
