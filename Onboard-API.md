@@ -3,7 +3,7 @@
 Acceptance criteria to be added
 
 
-[![VSIX](https://user-images.githubusercontent.com/80381121/131610265-7fd6c1b1-42bf-4a48-a036-68e78a50b9d8.png)](https://user-images.githubusercontent.com/80381121/174956851-fa52d8a8-d78e-4b8f-97aa-6428df04be6c.mp4)
+[![Navigate and Create API](https://user-images.githubusercontent.com/92164758/165923472-1dd359f7-e207-4496-ae63-d71c3410d670.jpg)](https://user-images.githubusercontent.com/80381121/174956851-fa52d8a8-d78e-4b8f-97aa-6428df04be6c.mp4)
 
 
 Open Gateway dropdown and click on APIs, it will take you to API list. Then click on **_Create API_** button.
