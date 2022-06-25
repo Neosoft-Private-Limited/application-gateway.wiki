@@ -18,7 +18,7 @@ You need to set an Expiry time after which the key will expires. Select a value 
 
 After saving the data, it will redirect to update key page.
 
-You can check the Ley list page, it will now have new created Key in the list.
+You can check the Key list page, it will now have new created Key in the list.
 
 ![ApiList](https://user-images.githubusercontent.com/80381121/171159200-3f8f7214-f8ae-4cbc-abec-93018713b5d0.png)
 
