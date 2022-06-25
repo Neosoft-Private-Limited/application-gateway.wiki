@@ -20,6 +20,9 @@ With the help of ChooseApi page you will be able to add key to API.
 **This page contains following fields,**
 
 ### Add API Access Rights
+To Add an API to your Key , you need to select an API from grid. To select an API, you can Scroll through your APIs Name list or you can use the Search field to search API by names or you can also Group by Authentication type to filter your APIs.
+When you select the API the list will get filtered based on Authentication type.
+
 ![chooseApi2](https://user-images.githubusercontent.com/88362571/173863407-aba6f9f2-d0ae-429a-8150-1c4549df75.png)
 
 
