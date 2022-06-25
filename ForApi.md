@@ -22,7 +22,7 @@ With the help of ChooseApi page you will be able to add key to API.
 To Add an API to your Key , you need to select an API from grid. To select an API, you can Scroll through your APIs Name list or you can use the Search field to search API by names or you can also Group by Authentication type to filter your APIs.
 When you select the API the list will get filtered based on Authentication type.
 
-![FilteredApis](https://user-images.githubusercontent.com/88362571/175787831-538f0f05-daba-4698-9cff-f38f48097889.PNG)
+![FilteredApis1](https://user-images.githubusercontent.com/88362571/175787932-8f017832-afdb-43f6-8fb0-95e299f6683c.png)
 
 
 ### Global Limits and Quotas
