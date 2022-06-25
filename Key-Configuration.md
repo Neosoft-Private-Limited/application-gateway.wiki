@@ -16,8 +16,9 @@ You need to set an Expiry time after which the key will expires. Select a value 
 
 ![key_CreateFilled](https://user-images.githubusercontent.com/88362571/175786778-d7f09dc8-0e8a-4aee-ab30-22e25cd96698.png)
 After saving the data, it will redirect to update key page.
+![key_create](https://user-images.githubusercontent.com/88362571/175786989-2b39dae5-794f-47c0-92f9-c1b2be33090a.PNG)
 
 You can check the Key list page, it will now have new created Key in the list.
 
-![ApiList](https://user-images.githubusercontent.com/80381121/171159200-3f8f7214-f8ae-4cbc-abec-93018713b5d0.png)
+![key_list1](https://user-images.githubusercontent.com/88362571/175787124-a99c8f65-be12-4dfb-80e1-234d7c18fe4f.png)
 
