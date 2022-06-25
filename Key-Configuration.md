@@ -15,7 +15,7 @@ You need to set an Expiry time after which the key will expires. Select a value 
 **Now, fill all the details and click on Create button on top right corner.**
 
 ![key_CreateFilled](https://user-images.githubusercontent.com/88362571/175786778-d7f09dc8-0e8a-4aee-ab30-22e25cd96698.png)
-After saving the data, "A Key generated successfully" pop-up will be displayed with the key ID. The value returned in the key_id parameter of the response of the key you can now use to access the API . Click Copy to clipboard and paste into a text document to use it later, and now after succcessfully creating key  it will redirect you to update key page.
+After saving the data, "A Key generated successfully" pop-up will be displayed with the key ID. The value returned in the key_id parameter of the response of the key you can now use to access the API . Click Copy to clipboard and paste into a text document to use it later, and now after successfully creating key  it will redirect you to update key page.
 ![key_create](https://user-images.githubusercontent.com/88362571/175786989-2b39dae5-794f-47c0-92f9-c1b2be33090a.PNG)
 
 You can check the Key list page, it will now have new created Key in the list.
