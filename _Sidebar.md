@@ -38,7 +38,7 @@
 
 ### [Onboard Key with Api(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-Key-with-Api)
 * [Description(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyDesc)
-* [ApiList(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyList)
+* [Add API Access Rights(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#Add-API-Access-Rights)
 * [Global Rate Limit and Quota (nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalRateLimit)
 * [Global Throttle (nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#ApiKeyGlobalThrottle)
 * [API Version(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForApi#KeyApiVersion)
