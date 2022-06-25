@@ -54,7 +54,7 @@
 
 ### [Key Configuration(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Configuration)
 * [Alias](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Configuration#Alias)
-* [Expires](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Configuration#Expire)
+* [Expires](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Configuration#Expires)
 
 ## [Policy Module (Alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Policy-Module)
 
