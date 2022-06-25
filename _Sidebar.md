@@ -53,8 +53,8 @@
 * [PerApi Rate Limit And Quota(Vivek)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/ForPolicy#PerApi-Rate-Limit-And-Quota)
 
 ### [Key Configuration(Nikita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Configuration)
-* [Alias Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Alias)
-* [Expire](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/KeyConf#Expire)
+* [Alias](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Configuration#Alias)
+* [Expires](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Key-Configuration#Expire)
 
 ## [Policy Module (Alfaiz)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Policy-Module)
 
