@@ -2,11 +2,11 @@
 
 Rate limiting is one of the fundamental aspects of managing traffic to your APIs. Rate limiting can easily become one of the easiest and most efficient ways to control traffic to your APIs. Rate limit may be used as an extra line of defence around the attempted denial of service attacks.
 
+[![Navigate and Create API](https://user-images.githubusercontent.com/92164758/165923472-1dd359f7-e207-4496-ae63-d71c3410d670.jpg)](https://user-images.githubusercontent.com/87525401/177274775-6020cdd5-8649-423b-8790-3e708a8a0fcc.mp4)
+
 ![RateLimit](https://user-images.githubusercontent.com/87525401/174574032-40ce82fd-b5bc-48cc-9563-b31f01a78679.PNG)
 
 **How Rate Limit works**
-
-https://user-images.githubusercontent.com/87525401/177274775-6020cdd5-8649-423b-8790-3e708a8a0fcc.mp4
 
 Rate limits are calculated in Requests Per Second (RPS). For example, let’s say you only want to allow a user to call the API a maximum of 10 times per minute. In this case, you would apply a rate limit to their API expressed as “10 requests per 60 seconds”. 
 
