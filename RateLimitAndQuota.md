@@ -6,6 +6,8 @@ Rate limiting is one of the fundamental aspects of managing traffic to your APIs
 
 **How Rate Limit works**
 
+https://user-images.githubusercontent.com/87525401/177274775-6020cdd5-8649-423b-8790-3e708a8a0fcc.mp4
+
 Rate limits are calculated in Requests Per Second (RPS). For example, let’s say you only want to allow a user to call the API a maximum of 10 times per minute. In this case, you would apply a rate limit to their API expressed as “10 requests per 60 seconds”. 
 
 ![RateLimit1](https://user-images.githubusercontent.com/87525401/174574440-686b1e8c-294e-4d16-84e7-6a529536bc43.PNG)
