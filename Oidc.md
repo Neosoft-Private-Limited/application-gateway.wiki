@@ -18,6 +18,7 @@ An ID token is evidence of authentication; an access token is not. This is becau
 
 Access tokens exist to authorize access to resources, such as applications and servers, on a limited basis.
 
+![OIDC Demo](https://user-images.githubusercontent.com/80379995/177537678-b98f7d3e-b575-4589-a273-3acab262c82c.mp4)
 
 In update API page, in Settings tab, there is one section name Authentication in which you can choose OIDC and it will look like below,
 
