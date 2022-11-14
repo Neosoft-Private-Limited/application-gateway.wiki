@@ -1,6 +1,6 @@
 # [Application Gateway (API Management Platform)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Home)
 
-## [API Module (Ankita)](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Module)
+## [API Module](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Api-Module)
 
 ### [Onboard API](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-API)
 * [API Name](https://github.com/NeoSOFT-Technologies/application-gateway/wiki/Onboard-API#API-Name)
